@@ -1,0 +1,119 @@
+{
+  "snapshot": "2026-12-20",
+  "generato": "2026-12-20T11:52:54+00:00",
+  "avvertenza": "I dati piu' recenti di Comext sono incompleti: non tutti gli stati dichiarano entro lo stesso mese. Verificare sempre la copertura per dichiarante prima di leggere l'ultimo mese come un fatto.",
+  "file": [
+    {
+      "file": "chokepoint_anagrafica.csv",
+      "righe": 28,
+      "fonte": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/PortWatch_chokepoints_database/FeatureServer/0/query",
+      "nota": "Coordinate e traffico annuo dei 28 chokepoint monitorati da IMF PortWatch.",
+      "scaricato": "2026-12-20T11:51:50+00:00",
+      "sha256": "6dfe25d3ecfb440ff256a5f1b9bfe6c1f5498f07ef49a7d2e81e3569a978e006"
+    },
+    {
+      "file": "hormuz_transiti_giornalieri.csv",
+      "righe": 2904,
+      "fonte": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query",
+      "nota": "Transiti giornalieri stimati da dati AIS satellitari. Nelle aree di conflitto jamming, spoofing e transponder spenti fanno sottostimare i transiti reali.",
+      "scaricato": "2026-12-20T11:51:50+00:00",
+      "sha256": "68d8ae47c1ed272789bdb14cb8cd08e273d9bc89053be6180c7b6a586fccd840"
+    },
+    {
+      "file": "chokepoint_transiti_mensili.csv",
+      "righe": 2688,
+      "fonte": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query",
+      "nota": "Media giornaliera dei transiti, per mese, su tutti i chokepoint.",
+      "scaricato": "2026-12-20T11:51:56+00:00",
+      "sha256": "90db729e61e14ab4894420385fd069b71fc87c0bd03476d9e4ea370e5aa1c653"
+    },
+    {
+      "file": "lubrificanti_italia_valore_unitario_per_origine.csv",
+      "righe": 11815,
+      "fonte": "https://ec.europa.eu/eurostat/api/comext/dissemination/sdmx/2.1/data/DS-045409/M.IT..27101971+27101981+27101983+27101985+27101987+27101991+27101993+27101999.1.QUANTITY_IN_100KG+VALUE_IN_EUROS?format=SDMX-CSV&startPeriod=2019-01",
+      "nota": "Dettaglio per dichiarante e origine. La colonna fuori_scala segnala le celle escluse dall'aggregato perche' il valore unitario e' oltre quattro volte distante dalla mediana: non sono state cancellate, solo tenute fuori dalla media.",
+      "scaricato": "2026-12-20T11:52:04+00:00",
+      "sha256": "aa0b3624ba0f1ab3dfae0f6870b24fa35c4d166a49baeb38555df2397f67b3e1"
+    },
+    {
+      "file": "lubrificanti_italia_valore_unitario.csv",
+      "righe": 94,
+      "fonte": "https://ec.europa.eu/eurostat/api/comext/dissemination/sdmx/2.1/data/DS-045409/M.IT..27101971+27101981+27101983+27101985+27101987+27101991+27101993+27101999.1.QUANTITY_IN_100KG+VALUE_IN_EUROS?format=SDMX-CSV&startPeriod=2019-01",
+      "nota": "Import di IT, tutte le origini. Valore unitario implicito (valore diviso quantita'), non un indice di prezzo. Esclude le celle fuori scala elencate nel file per origine e i mesi ancora incompleti.",
+      "scaricato": "2026-12-20T11:52:04+00:00",
+      "sha256": "a83762c226c1c1715aaeab86db181a1a3315a498a5c898537ed99be0c3626b62"
+    },
+    {
+      "file": "lubrificanti_italia_per_codice_valore_unitario_per_origine.csv",
+      "righe": 11815,
+      "fonte": "https://ec.europa.eu/eurostat/api/comext/dissemination/sdmx/2.1/data/DS-045409/M.IT..27101971+27101981+27101983+27101985+27101987+27101991+27101993+27101999.1.QUANTITY_IN_100KG+VALUE_IN_EUROS?format=SDMX-CSV&startPeriod=2019-01",
+      "nota": "Dettaglio per dichiarante e origine. La colonna fuori_scala segnala le celle escluse dall'aggregato perche' il valore unitario e' oltre quattro volte distante dalla mediana: non sono state cancellate, solo tenute fuori dalla media.",
+      "scaricato": "2026-12-20T11:52:21+00:00",
+      "sha256": "aa0b3624ba0f1ab3dfae0f6870b24fa35c4d166a49baeb38555df2397f67b3e1"
+    },
+    {
+      "file": "lubrificanti_italia_per_codice_valore_unitario.csv",
+      "righe": 751,
+      "fonte": "https://ec.europa.eu/eurostat/api/comext/dissemination/sdmx/2.1/data/DS-045409/M.IT..27101971+27101981+27101983+27101985+27101987+27101991+27101993+27101999.1.QUANTITY_IN_100KG+VALUE_IN_EUROS?format=SDMX-CSV&startPeriod=2019-01",
+      "nota": "Import di IT, tutte le origini. Valore unitario implicito (valore diviso quantita'), non un indice di prezzo. Esclude le celle fuori scala elencate nel file per origine e i mesi ancora incompleti.",
+      "scaricato": "2026-12-20T11:52:21+00:00",
+      "sha256": "a36a8fc46523e3331f281b38301584b6245bcd094240098ce32eecc676b26e85"
+    },
+    {
+      "file": "lubrificanti_italia_origine.csv",
+      "righe": 3667,
+      "fonte": "https://ec.europa.eu/eurostat/api/comext/dissemination/sdmx/2.1/data/DS-045409/M.IT..27101971+27101981+27101983+27101985+27101987+27101991+27101993+27101999.1.QUANTITY_IN_100KG?format=SDMX-CSV&startPeriod=2019-01",
+      "nota": "Import di IT per paese di origine.",
+      "scaricato": "2026-12-20T11:52:25+00:00",
+      "sha256": "984f43b97a66ffda2a7d012b1766b7e16b6b94a03b8ec8a6e9ff93f82bdadf01"
+    },
+    {
+      "file": "greggio_italia_valore_unitario_per_origine.csv",
+      "righe": 1634,
+      "fonte": "https://ec.europa.eu/eurostat/api/comext/dissemination/sdmx/2.1/data/DS-045409/M.IT..27090090.1.QUANTITY_IN_100KG+VALUE_IN_EUROS?format=SDMX-CSV&startPeriod=2019-01",
+      "nota": "Dettaglio per dichiarante e origine. La colonna fuori_scala segnala le celle escluse dall'aggregato perche' il valore unitario e' oltre quattro volte distante dalla mediana: non sono state cancellate, solo tenute fuori dalla media.",
+      "scaricato": "2026-12-20T11:52:27+00:00",
+      "sha256": "b028ff89e6ffebbdcc7ef2369c7cfd04d2979dc7e1f026afa71de0e26823bc66"
+    },
+    {
+      "file": "greggio_italia_valore_unitario.csv",
+      "righe": 94,
+      "fonte": "https://ec.europa.eu/eurostat/api/comext/dissemination/sdmx/2.1/data/DS-045409/M.IT..27090090.1.QUANTITY_IN_100KG+VALUE_IN_EUROS?format=SDMX-CSV&startPeriod=2019-01",
+      "nota": "Import di IT, tutte le origini. Valore unitario implicito (valore diviso quantita'), non un indice di prezzo. Esclude le celle fuori scala elencate nel file per origine e i mesi ancora incompleti.",
+      "scaricato": "2026-12-20T11:52:27+00:00",
+      "sha256": "7f0cfe3c9a4affd07370a55fa2a54dc89dde7701df2a1c3633f07cc4d92f7798"
+    },
+    {
+      "file": "elio_ue_valore_unitario_per_origine.csv",
+      "righe": 1749,
+      "fonte": "https://ec.europa.eu/eurostat/api/comext/dissemination/sdmx/2.1/data/DS-045409/M.IT+DE+FR+NL+ES..28042910.1.QUANTITY_IN_100KG+VALUE_IN_EUROS?format=SDMX-CSV&startPeriod=2019-01",
+      "nota": "Dettaglio per dichiarante e origine. La colonna fuori_scala segnala le celle escluse dall'aggregato perche' il valore unitario e' oltre quattro volte distante dalla mediana: non sono state cancellate, solo tenute fuori dalla media.",
+      "scaricato": "2026-12-20T11:52:44+00:00",
+      "sha256": "39d470fb82568f42dff80996574eed3db69a415b7ebe1b812b19902aa879381c"
+    },
+    {
+      "file": "elio_ue_valore_unitario.csv",
+      "righe": 94,
+      "fonte": "https://ec.europa.eu/eurostat/api/comext/dissemination/sdmx/2.1/data/DS-045409/M.IT+DE+FR+NL+ES..28042910.1.QUANTITY_IN_100KG+VALUE_IN_EUROS?format=SDMX-CSV&startPeriod=2019-01",
+      "nota": "Import di IT+DE+FR+NL+ES, solo origini extra-UE. Valore unitario implicito (valore diviso quantita'), non un indice di prezzo. Esclude le celle fuori scala elencate nel file per origine e i mesi ancora incompleti.",
+      "scaricato": "2026-12-20T11:52:44+00:00",
+      "sha256": "419133f6a45f32bc0adda48bce107c1d4b4d95d31c14d4a5ebbcd55eee978e1c"
+    },
+    {
+      "file": "elio_ue_origine.csv",
+      "righe": 2452,
+      "fonte": "https://ec.europa.eu/eurostat/api/comext/dissemination/sdmx/2.1/data/DS-045409/M.IT+DE+FR+NL+ES..28042910.1.QUANTITY_IN_100KG?format=SDMX-CSV&startPeriod=2019-01",
+      "nota": "Import di IT+DE+FR+NL+ES per paese di origine.",
+      "scaricato": "2026-12-20T11:52:54+00:00",
+      "sha256": "9c1b60a4df5fe68999f852d56182c785f3612588195bef8fae7ef601e186c833"
+    },
+    {
+      "file": "sito/assets/terre.json",
+      "righe": 127,
+      "fonte": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_land.geojson",
+      "nota": "Natural Earth 110m, dominio pubblico. Coordinate arrotondate a 2 decimali.",
+      "scaricato": "2026-12-20T11:52:54+00:00",
+      "sha256": "7f0e3603d453dd21da97094847fdb7e0c74f2193fcffb358e8e8b30e62d48ab9"
+    }
+  ]
+}
